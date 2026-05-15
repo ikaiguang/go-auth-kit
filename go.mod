@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/go-kratos/kratos/v2 v2.9.2
 	github.com/golang-jwt/jwt/v5 v5.3.1
-	github.com/ikaiguang/go-kit v0.0.6
+	github.com/ikaiguang/go-kit v0.0.9
 	github.com/ikaiguang/go-kratos-kit v0.0.1
 	github.com/ikaiguang/go-redis-kit v0.0.1
 	github.com/redis/go-redis/v9 v9.19.0

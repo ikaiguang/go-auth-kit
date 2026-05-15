@@ -39,6 +39,8 @@ github.com/hashicorp/go-multierror v1.1.1 h1:H5DkEtf6CXdFp0N0Em5UCwQpXMWke8IA0+l
 github.com/hashicorp/go-multierror v1.1.1/go.mod h1:iw975J/qwKPdAO1clOe2L8331t/9/fmwbPZ6JB6eMoM=
 github.com/ikaiguang/go-kit v0.0.6 h1:FH+EfJpje+ooIquuzJ2TvWrrIdUxLnVvHh9NlO0+4X8=
 github.com/ikaiguang/go-kit v0.0.6/go.mod h1:MkcVXy5VSCiDYIYm1xj5jUoEeqs57vDFUPzASxz/GXU=
+github.com/ikaiguang/go-kit v0.0.9 h1:V/YQ9Zn7Il6ItU4avDbjW/woCGMMmBuas6T2y37AqfQ=
+github.com/ikaiguang/go-kit v0.0.9/go.mod h1:sw/9fl2Qd63oCEbZMOu+iCsGrVcbl3fM1RZzFndo1Do=
 github.com/ikaiguang/go-kratos-kit v0.0.1 h1:QM4O5WnmOt1Mj9z5KCLaktWbDvkhMrTbfCCQiSYo3wU=
 github.com/ikaiguang/go-kratos-kit v0.0.1/go.mod h1:dKmKnZNx2Q5R68713rBThP2i448wdcMr4zyNOCt7Xfs=
 github.com/ikaiguang/go-redis-kit v0.0.1 h1:pI7zHvkNMbostLPfaim0lRdLffbwfn+KdCL6ZdqrhlM=
